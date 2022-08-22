@@ -39,12 +39,14 @@
 <td> Post deleted </td>
 <td> Pass </td>
 <td> Wow </td>
-</tr><td>4</td>
+</tr>
+<tr>
+<td>5</td>
 <td>  Editing user info </td>
 <td> User info edited </td>
 <td> User info edited </td>
 <td> Pass </td>
-<td> Wonderful </td>
+<td> User can't change avatar </td>
 </tr>
 <tbody>
 </table>
