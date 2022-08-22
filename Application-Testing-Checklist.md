@@ -48,5 +48,20 @@
 <td> Pass </td>
 <td> User can't change avatar </td>
 </tr>
+<tr>
+<td>6</td>
+<td>  Adding friends </td>
+<td> Friend is invited </td>
+<td> Friend is invited </td>
+<td> Pass </td>
+<td> Good </td>
+</tr>
+<td>7</td>
+<td>  Confirming of friend requests </td>
+<td> Friend is added </td>
+<td> Friend is added </td>
+<td> Pass </td>
+<td> Good </td>
+</tr>
 <tbody>
 </table>
