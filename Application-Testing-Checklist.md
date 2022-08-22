@@ -32,5 +32,19 @@
 <td> Pass </td>
 <td> Perfect </td>
 </tr>
+<tr>
+<td>4</td>
+<td>  Deleting </td>
+<td> Post deleted </td>
+<td> Post deleted </td>
+<td> Pass </td>
+<td> Wow </td>
+</tr><td>4</td>
+<td>  Editing user info </td>
+<td> User info edited </td>
+<td> User info edited </td>
+<td> Pass </td>
+<td> Wonderful </td>
+</tr>
 <tbody>
 </table>
