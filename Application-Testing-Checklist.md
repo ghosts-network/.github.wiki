@@ -56,12 +56,21 @@
 <td> Pass </td>
 <td> Good </td>
 </tr>
+<tr>
 <td>7</td>
 <td>  Confirming of friend requests </td>
 <td> Friend is added </td>
 <td> Friend is added </td>
 <td> Pass </td>
 <td> Good </td>
+</tr>
+<tr>
+<td>8</td>
+<td>  Deleting the friend </td>
+<td> Friend is deleted </td>
+<td> Friend is deleted </td>
+<td> Pass </td>
+<td> User can't delete friend through friend's page </td>
 </tr>
 <tbody>
 </table>
